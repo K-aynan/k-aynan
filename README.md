@@ -1,130 +1,130 @@
-<!-- GitHub profile README | Verified engineering snapshot: 2026-10-09 -->
+<!-- GitHub profile README | Updated: 2026-11-03 -->
 
 <div align="center">
 
-<p><strong>BACKEND ENGINEERING &nbsp; / &nbsp; DISTRIBUTED SYSTEMS &nbsp; / &nbsp; AI ENGINEERING</strong></p>
+<p><strong>BACKEND ENGINEERING &nbsp;/&nbsp; DISTRIBUTED SYSTEMS &nbsp;/&nbsp; PLATFORM AUTOMATION</strong></p>
 
 # Kaynan Nascimento
 
-### Building reliable software and the engineering systems that make it verifiable.
+### Building reliable workflow software and the engineering systems that make change verifiable.
 
-Computer Science undergraduate | Brazil | Python / FastAPI | Platform & Systems Engineering
+Computer Science undergraduate | Brazil | Python / FastAPI | Platform & AI Engineering
 
+<p>
 <a href="https://www.linkedin.com/in/kaynan-nascimento-5b0305268/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-<a href="https://github.com/K-aynan?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Public%20projects-24292F?style=flat-square&logo=github&logoColor=white" alt="Explore public repositories"></a>
-<a href="#engineering-activity"><img src="https://img.shields.io/badge/Engineering-Verified%20activity-1875D1?style=flat-square" alt="Verified engineering activity"></a>
+<a href="https://github.com/K-aynan?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Public%20projects-24292F?style=flat-square&logo=github&logoColor=white" alt="Browse public repositories"></a>
+<a href="#verified-github-activity"><img src="https://img.shields.io/badge/Engineering-Verified%20activity-1875D1?style=flat-square" alt="View verified engineering activity"></a>
+</p>
 
 </div>
 
 ---
 
-## What I work on
+## About me
 
-I build primarily in **Python**, focusing on backend infrastructure, distributed execution, and the engineering systems surrounding the software development process.
+I'm a Computer Science undergraduate focused on **backend engineering, distributed systems, and engineering infrastructure**. My work centers on making complex systems predictable under failure, observable during execution, and safe to change.
 
-My interests converge on three practical questions: **What happens when work fails halfway through? How do we recover without duplicating effects? How can a change be validated and traced to the exact source that produced it?**
+I spend most of my engineering time on two distinct initiatives: **Khorion**, a workflow and process platform, and **ArcFoundry**, a multi-repository engineering platform. I use AI-assisted development with explicit contracts and reproducible validation rather than treating generated changes as automatically correct.
 
-The two main projects where I explore those questions are **Khorion** and **ArcFoundry**.
+## What I'm building
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>Khorion</h3>
-<p><strong>Workflow orchestration and execution infrastructure</strong></p>
-<p>An evolving platform for designing, executing, and inspecting workflows. I focus on the backend and the correctness of execution under real-world failure conditions.</p>
-<p><strong>Engineering areas</strong></p>
+<p><strong>Enterprise workflow and process infrastructure</strong></p>
+<p>A platform under development for modeling, orchestrating, and inspecting business workflows, with an emphasis on execution integrity and operational visibility.</p>
+<p><strong>Engineering focus</strong></p>
 <ul>
-<li>Versioned workflows and execution lifecycles</li>
-<li>Asynchronous workers and task coordination</li>
-<li>Transactional outbox, delivery, and replay</li>
-<li>Idempotency, retries, and recovery</li>
-<li>Auditability, operational visibility, and API contracts</li>
+<li>Workflow lifecycle, versioning, publishing, and immutable execution snapshots</li>
+<li>Asynchronous execution, worker coordination, retries, and recovery</li>
+<li>Idempotency, transaction boundaries, and consistent state transitions</li>
+<li>API contracts, audit trails, and operational diagnostics</li>
+<li>A product direction encompassing governed automation and process intelligence</li>
 </ul>
-<p><strong>Core tools:</strong> Python, FastAPI, PostgreSQL, Redis, RQ, Alembic, Docker, and pytest.</p>
+<p><strong>Core stack:</strong> Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, Redis, RQ, Next.js, React, Docker</p>
 </td>
 <td width="50%" valign="top">
 <h3>ArcFoundry</h3>
-<p><strong>Engineering infrastructure for multi-repository systems</strong></p>
-<p>A separate engineering system for reasoning about changes across repositories without treating GitHub, individual workers, or AI models as the final authority over architecture.</p>
-<p><strong>Engineering areas</strong></p>
+<p><strong>Engineering infrastructure across repositories</strong></p>
+<p>A separate platform for making source changes, architectural decisions, and automated engineering work traceable and reviewable.</p>
+<p><strong>Engineering focus</strong></p>
 <ul>
-<li>Explicit architecture and capability contracts</li>
-<li>Source provenance and dependency analysis</li>
-<li>Validation, regression evidence, and review</li>
-<li>Governed automation and traceable integration</li>
-<li>AI-assisted engineering with verifiable outcomes</li>
+<li>Architecture contracts and explicit capability boundaries</li>
+<li>Source provenance, repository inventory, and dependency intelligence</li>
+<li>Coordinated work, reconciliation, and controlled promotion</li>
+<li>Regression evidence, repeatable CI, and adversarial review</li>
+<li>Governed AI-assisted engineering with human acceptance gates</li>
 </ul>
-<p><strong>Guiding principle:</strong> Models can propose changes; evidence and explicit contracts govern acceptance.</p>
+<p><strong>Core stack:</strong> Go, Python, Git, GitHub Actions, and validation tooling</p>
 </td>
 </tr>
 </table>
 
-> **Project status:** These are active private engineering projects, not claims of publicly deployed products. Descriptions intentionally focus on engineering scope rather than disclosing private source or operational details. Khorion is the product; ArcFoundry is a distinct engineering system.
-
-## Engineering activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/K-aynan/k-aynan/main/assets/engineering-activity.svg" alt="Authenticated GitHub snapshot on 9 October 2026: 883 issues opened, 2,698 pull requests opened, and 2,617 pull requests merged" width="100%">
-
-</div>
-
-The old public stats card showed **2 issues** and **8 PRs** because it could not see most private organizational work. The figures above were verified using **authenticated GitHub Search on 9 October 2026**.
-
-| Repository organization | Issues opened by my account | PRs opened by my account | PRs merged |
-| :-- | --: | --: | --: |
-| Khorion | 140 | 280 | 246 |
-| ArcFoundry | 741 | 2,410 | 2,366 |
-| **All accessible repositories** | **883** | **2,698** | **2,617** |
-
-<sub>Counts represent GitHub events attributed to <strong>@K-aynan</strong>, including private-repository activity and AI-assisted engineering workflows. They are not counts of handwritten code, commits, independent project authorship, or deployments. This is a dated snapshot, not a live counter. <a href="docs/metrics-methodology.md">Definitions, queries, and verification notes</a>.</sub>
+> **Scope and status:** Khorion and ArcFoundry are active, private engineering initiatives, not claims of generally available products or live production deployments. Khorion is the product; ArcFoundry is the distinct engineering platform used to structure and validate engineering work.
 
 ## How I approach engineering
 
-**A green check is evidence, not the end of the investigation.** My preferred workflow is:
+I care about what happens *after* the happy path: duplicated effects, interrupted work, incompatible changes, missing evidence, and systems that cannot explain their own state.
 
-1. **Reconstruct the current state.** Read the live code, architectural contracts, open work, and exact base revision.
-2. **Make the failure reproducible.** Establish a regression or an explicit invariant before changing behavior.
-3. **Implement the smallest coherent boundary.** Reuse existing ownership and avoid parallel sources of truth.
-4. **Validate and review adversarially.** Test failure modes, identity, compatibility, and integration, not only the happy path.
-5. **Verify the integrated result.** Candidate and merged revisions are distinct validation targets.
+1. **Reconstruct before changing.** Read the actual code, current revision, and relevant contracts.
+2. **Prove the failure.** Create a reproducible regression or an explicit invariant.
+3. **Change a coherent boundary.** Remove unnecessary duplication without weakening behavioral coverage.
+4. **Validate independently.** Check error paths, compatibility, isolation, and integration, not only successful execution.
+5. **Verify after integration.** A passing candidate and a passing merged revision are different pieces of evidence.
 
-I use AI-assisted engineering extensively while keeping architecture decisions, acceptance criteria, and verification explicit. **Automation throughput does not replace engineering accountability.**
+**Current focus (November 2026):** making large test suites less redundant and costly while preserving behavior, strengthening source-to-validation traceability, and developing governed engineering automation.
+
+## Verified GitHub activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/K-aynan/k-aynan/main/assets/engineering-activity.svg" alt="Verified snapshot on 3 November 2026: 970 issues opened, 3,148 pull requests opened, and 3,064 pull requests merged" width="100%">
+
+</div>
+
+These are **authenticated GitHub Search results from 3 November 2026**, including accessible private organizational repositories. This is a dated snapshot, not a live counter.
+
+| Scope | Issues opened | PRs opened | PRs merged |
+| :-- | --: | --: | --: |
+| Khorion | 191 | 516 | 481 |
+| ArcFoundryhq | 777 | 2,624 | 2,578 |
+| Other accessible repositories | 2 | 8 | 5 |
+| **Total** | **970** | **3,148** | **3,064** |
+
+<sub>Counts represent GitHub events attributed to <strong>@K-aynan</strong>, including private and AI-assisted engineering work. They do not measure handwritten code, independent authorship, code quality, or deployed software. <a href="docs/metrics-methodology.md">Definitions, exact queries, and verification method</a>.</sub>
 
 ## Selected public projects
 
-These smaller repositories contain accessible code and show parts of the foundation behind my larger systems work.
+Smaller, publicly accessible projects provide examples of my backend and data foundations.
 
-| Project | What it demonstrates | Stack |
+| Repository | Focus | Technologies |
 | :-- | :-- | :-- |
-| **[Help Desk API](https://github.com/K-aynan/HelpDesk-Docker)** | Ticket management, REST endpoints, API organization, and a lightweight browser interface | FastAPI, SQLAlchemy, PostgreSQL, Vercel |
-| **[E-commerce Data Visualization](https://github.com/K-aynan/datacharts)** | Exploratory analysis, distributions, correlation, and reproducible plots | Python, pandas, Matplotlib, Seaborn |
-| **[Interactive E-commerce Dashboard](https://github.com/K-aynan/Dash_Application)** | Making exploratory charts usable through an interactive web application | Python, Dash, Plotly |
+| **[Help Desk API](https://github.com/K-aynan/HelpDesk-Docker)** | REST-based ticket management with a lightweight web interface | FastAPI, SQLAlchemy, PostgreSQL |
+| **[E-commerce Data Visualization](https://github.com/K-aynan/datacharts)** | Data exploration, distributions, and analytical visualizations | Python, pandas, Matplotlib, Seaborn |
+| **[Interactive E-commerce Dashboard](https://github.com/K-aynan/Dash_Application)** | Interactive access to business and data visualizations | Python, Dash, Plotly |
 
-My [public repository list](https://github.com/K-aynan?tab=repositories) also includes coursework and experiments. These are learning artifacts, not substitutes for the private engineering programs above.
+Additional coursework and experiments are available in [my public repositories](https://github.com/K-aynan?tab=repositories).
 
-## Toolbox
+## Technical toolbox
 
 | Area | Technologies and practices |
 | :-- | :-- |
-| **Languages** | Python, TypeScript, JavaScript, SQL; foundations in C |
-| **Backend** | FastAPI, REST/OpenAPI, SQLAlchemy, Alembic, asynchronous processing, worker queues |
-| **Data & state** | PostgreSQL, Redis, MySQL, relational modeling, migrations |
-| **Frontend** | React, Vue, HTML/CSS, Sass |
-| **Platform** | Docker, Linux, Git, GitHub Actions, CI, repeatable environments |
-| **Quality** | pytest, regression testing, API/contract tests, architecture validation, observability |
-| **AI & data** | LLM integration and evaluation, model-serving exploration, pandas, Plotly, data visualization |
+| **Languages** | Python, Go, TypeScript, JavaScript, SQL; foundations in C |
+| **Backend & orchestration** | FastAPI, REST/OpenAPI, SQLAlchemy, Alembic, asynchronous workers, queue-based execution |
+| **Databases & state** | PostgreSQL, Redis, MySQL, data modeling, migrations, idempotency |
+| **Frontend & visualization** | React, Next.js, HTML/CSS, Dash, Plotly |
+| **Infrastructure** | Docker, Linux, Git, GitHub Actions, reproducible CI |
+| **Quality & AI** | pytest, regression and contract testing, architecture validation, source provenance, LLM-assisted engineering |
 
-I am especially interested in **reliable workflow systems, engineering automation, architecture analysis, and local AI infrastructure**. My current learning is driven by building and testing systems rather than decorative proficiency bars.
+## Looking ahead
 
-## Where I am heading
-
-I am finishing my **B.Sc. in Computer Science** and building toward backend/platform engineering roles, with growing interests in AI systems and infrastructure. I am open to conversations about **Python backend engineering, platform engineering, and early-career opportunities**.
+I'm completing my **B.Sc. in Computer Science** and developing deeper expertise in **backend/platform engineering, distributed execution, and AI infrastructure**. I'm open to conversations about engineering opportunities, systems design, and technically ambitious projects.
 
 <div align="center">
 
 **Good systems should be understandable when they work and explainable when they fail.**
 
-[Explore my repositories](https://github.com/K-aynan?tab=repositories) | [Connect on LinkedIn](https://www.linkedin.com/in/kaynan-nascimento-5b0305268/) | [View GitHub contributions](https://github.com/K-aynan)
+[Public projects](https://github.com/K-aynan?tab=repositories) | [LinkedIn](https://www.linkedin.com/in/kaynan-nascimento-5b0305268/) | [GitHub profile](https://github.com/K-aynan)
 
 </div>
