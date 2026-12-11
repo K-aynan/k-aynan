@@ -17,7 +17,6 @@ Computer Science undergraduate | Brazil | Python / FastAPI | Platform & AI Engin
 </p>
 
 </div>
-
 ---
 
 ## About me
